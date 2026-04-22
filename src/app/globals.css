@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap');
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -25,10 +27,11 @@ body {
   display: flex;
   flex-direction: column;
   color: var(--foreground);
-  background: var(--background);
+  background: rgba(0, 0, 0, 0.418);
   font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  font-family: "Play", sans-serif;
 }
 
 * {
@@ -46,4 +49,40 @@ a {
   html {
     color-scheme: dark;
   }
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+ 
+  border-top: 0px;
+  border-radius: 1px 1px 20px 20px;
+ 
+background: linear-gradient(330deg,rgb(0, 0, 0) 0%,rgba(0, 0, 0, 0.356) 50%, rgba(97, 162, 235, 0.685) 80%,rgb(226, 215, 52) 90%, rgb(238, 223, 20) 95%, rgb(243, 230, 42) 98%, rgb(255, 238, 0) 100%);
+ 
+}
+ 
+
+ 
+
+.titleHeader{
+  margin:30px 0;
+  font-size: 40px;
+  font-family: "Play", sans-serif;
+}
+
+.navHeader{
+display: flex;
+justify-content: space-around;
+list-style-type: none;
+width: 100vw;
+margin-bottom: 30px;
+font-size: 20px;
+}
+
+.navHeader > a:hover{
+  border-bottom: 1px solid rgba(255, 255, 255, 0.336);
+  cursor: pointer;
 }
